@@ -5,3 +5,9 @@ First I programmed the app to draw a circle wherever the user touched the canvas
 Then I was able to make the colors change by using set variables. When either of the color choice buttons were clicked, the color changed to the color that the button had listed. This was done by hoping up a color to the command.
 The slider allowed the dot sizes to vary in a range from big to small.
 The camera feature allowed the user to take any picture and was able to upload it to the canvas, so that the user could draw on it. Was made by using the camera commands listed for the camera feature.
+
+
+**Important ideas**
+Variables and parameters allow the programmer to control the app in the way that they wand it to.
+The properties allow the programmer to control different variables and parameters.
+Variables and parameters can also be  controlled by the program blocks.

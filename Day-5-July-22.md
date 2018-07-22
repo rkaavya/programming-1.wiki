@@ -22,5 +22,6 @@ Color is a string.
 These are all variables.
 Anit is a function/ procedure, called method inside class.
 Crash changes self color to scrap, and is a function.
+Let allows you to set something to be a constant.
 
 

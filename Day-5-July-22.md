@@ -24,4 +24,23 @@ Anit is a function/ procedure, called method inside class.
 Crash changes self color to scrap, and is a function.
 Let allows you to set something to be a constant.
 
+if x > 14 {
+
+print ("Hello")
+
+}
+
+
+This if statement tells a certain code to run only if it matches the if statement.
+If is only first test. 
+For second test you would use
+
+else if 
+
+
+Else if is always used after first time. Can be used for second, third ,fourth etc.
+
+== aka double equal sign is used to test for equality.
+
+
 
